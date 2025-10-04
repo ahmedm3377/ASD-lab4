@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="description" content="">
+<meta name="author" content="O. Kalu">
+<link rel="icon" href="favicon.ico">
+<script src="https://cdn.tailwindcss.com"></script>
+<title>eLibrary - a demo FastAPI webapp</title>
+</head>
+<body>
+<nav class="bg-blue-700 text-white p-4">
+    <div class="container mx-auto flex items-center justify-between">
+        <a class="text-xl font-bold" href="{{ url_for('home_page') }}">eLibrary : : : a basic demo webapp using FastAPI</a>
+        <button class="block md:hidden px-2 py-1 border border-white rounded" aria-label="Toggle navigation">
+            <svg class="h-6 w-6 fill-current" viewBox="0 0 24 24">
+                <path d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+        </button>
+        <div class="hidden md:flex flex-grow justify-end items-center">
+            <a class="text-white hover:text-gray-200 px-4" href="{{ url_for('browse_books') }}">Browse Books</a>
+        </div>
+    </div>
+</nav>
+
+<p class="py-4"></p>
+
+<div class="container mx-auto px-4">
+    <h3 class="text-2xl font-semibold text-gray-800">Welcome to Ahmed Ibrahim's eLibrary Management system (eLMS)</h3>
+    <hr class="my-4 border-gray-300"/>
+    <div class="text-gray-700 leading-relaxed">
+        <p>To browse and manage the <a class="text-blue-500 hover:underline" href="{{ url_for('browse_books') }}">catalogue of Books</a>, please first make sure to read the instructions and key points provided below. And then click the appropriate menu item, located on the menu-bar above.</p>
+        <p class="mt-4">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+    </div>
+</div>
+
+<footer class="bg-gray-200 text-gray-600 py-4 mt-8">
+    <div class="container mx-auto px-4 text-sm flex justify-between">
+        <span>O. Kalu : : : CS425-SWE</span>
+        <span>&copy; November 2018</span>
+    </div>
+</footer>
+</body>
+</html>
